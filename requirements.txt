@@ -1,0 +1,45 @@
+# =============================================================================
+# REQUIREMENTS — Customer Reviews Sentiment Analysis
+# KKR Gen AI Innovations | https://kkrgenaiinnovations.com/
+# =============================================================================
+#
+# INSTALLATION:
+#   pip install -r requirements.txt
+#
+# WHAT EACH PACKAGE DOES:
+# ─────────────────────────────────────────────────────────────────────────────
+# nltk        → Natural Language Toolkit — used for VADER sentiment analysis
+#               and text processing utilities
+#
+# pandas      → Handles CSV data loading and data manipulation
+#               (makes working with tabular data easy)
+#
+# matplotlib  → Creates bar charts and pie charts for visualization
+#               (the visual graphs showing sentiment distribution)
+#
+# colorama    → Adds colored terminal output on Windows
+#               (makes the console output more readable)
+#
+# =============================================================================
+#
+# MINIMUM REQUIRED (no chart/color support):
+#   Just Python standard library — no pip install needed!
+#   Run: python main.py
+#
+# FULL EXPERIENCE (all features):
+#   pip install -r requirements.txt
+#   Run: python main.py --method both --save
+#
+# =============================================================================
+
+# Core NLP library for VADER sentiment analysis
+nltk>=3.8.1
+
+# Data manipulation and CSV handling
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Colored console output (optional, makes output prettier)
+colorama>=0.4.6

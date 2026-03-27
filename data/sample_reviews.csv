@@ -1,0 +1,31 @@
+review_id,product,review_text,category
+1,Laptop,"This laptop is absolutely amazing! The performance is outstanding and battery life is excellent. Best purchase I've ever made!",Electronics
+2,Headphones,"Terrible product. Broke after 2 days. Waste of money. Very disappointed with the quality.",Electronics
+3,Phone,"The phone is okay. Nothing special. Camera is average. Battery life is decent. Does the job.",Electronics
+4,Tablet,"Fantastic tablet! Super fast, beautiful display, and the kids love it. Highly recommended!",Electronics
+5,Smartwatch,"Worst smartwatch ever. Constantly disconnects, poor battery, and customer support is useless.",Electronics
+6,Keyboard,"It's a keyboard. Types fine. Nothing exciting about it.",Accessories
+7,Mouse,"Love this mouse! Smooth movement, great grip, and the scroll wheel is perfect. Very happy!",Accessories
+8,Charger,"Completely useless. Stopped charging after a week. Total scam. Avoid at all costs.",Accessories
+9,USB Hub,"Works as expected. All ports function correctly. No complaints.",Accessories
+10,Monitor,"Absolutely stunning monitor! Crystal clear picture, vibrant colors, and great for gaming. Worth every penny!",Electronics
+11,Speaker,"Mediocre sound quality. Expected much better for the price. Not impressed.",Electronics
+12,Camera,"Incredible camera! Photos are breathtaking, easy to use, and the zoom is fantastic. Five stars!",Electronics
+13,Printer,"Piece of junk. Always jamming, ink cartridges empty too fast. Complete waste.",Electronics
+14,Router,"Pretty good router. Internet speed is stable. Setup was a little tricky but works fine.",Networking
+15,Webcam,"This webcam is perfect for video calls! Crystal clear video and the microphone picks up sound great.",Accessories
+16,Microphone,"Average microphone. Sound is decent. Nothing special. Gets the job done for basic use.",Accessories
+17,Gaming Chair,"Oh my goodness, this chair is incredible! Super comfortable, great support, and looks amazing!",Furniture
+18,Desk Lamp,"Poor quality lamp. Flickers constantly and the brightness is too low. Very unhappy.",Furniture
+19,Coffee Maker,"Best coffee maker I've owned! Makes perfect coffee every time. So happy with this purchase!",Appliances
+20,Blender,"The blender works, I guess. Nothing to get excited about. Does what it's supposed to do.",Appliances
+21,Air Fryer,"Absolutely love this air fryer! Food comes out crispy and delicious every time. Life changing!",Appliances
+22,Vacuum Cleaner,"Total disappointment. Suction is weak, clogs constantly. Complete waste of money.",Appliances
+23,Iron,"Standard iron. Heats up well. No issues. Does the job.",Appliances
+24,Backpack,"Amazing backpack! So many pockets, super comfortable, and looks great. Very durable!",Accessories
+25,Wallet,"Thin and low quality. Cards fall out. Not what I expected at all.",Accessories
+26,Sunglasses,"These sunglasses are wonderful! Great UV protection, comfortable fit, and stylish design.",Accessories
+27,Watch,"It's just a watch. Tells time. Nothing fancy.",Accessories
+28,Shoes,"Worst shoes I've ever bought. Hurt my feet, fell apart quickly. Total garbage.",Clothing
+29,Jacket,"This jacket is superb! Warm, stylish, and fits perfectly. Best winter jacket ever!",Clothing
+30,T-Shirt,"T-shirt is fine. Fits normally. Color is as shown. Decent quality for the price.",Clothing

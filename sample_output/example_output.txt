@@ -1,0 +1,214 @@
+
+======================================================================
+  CUSTOMER REVIEWS SENTIMENT ANALYSIS — SAMPLE OUTPUT
+  KKR Gen AI Innovations | https://kkrgenaiinnovations.com/
+======================================================================
+
+This file shows you exactly what the output looks like BEFORE you run
+the program. After running main.py, your actual output will look like
+this — but with your own data!
+
+======================================================================
+
+    ██╗  ██╗██╗  ██╗██████╗      ██████╗ ███████╗███╗   ██╗ █████╗ ██╗
+    ██║ ██╔╝██║ ██╔╝██╔══██╗    ██╔════╝ ██╔════╝████╗  ██║██╔══██╗██║
+    █████╔╝ █████╔╝ ██████╔╝    ██║  ███╗█████╗  ██╔██╗ ██║███████║██║
+    ██╔═██╗ ██╔═██╗ ██╔══██╗    ██║   ██║██╔══╝  ██║╚██╗██║██╔══██║██║
+    ██║  ██╗██║  ██╗██║  ██║    ╚██████╔╝███████╗██║ ╚████║██║  ██║██║
+    ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝    ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝
+
+  Customer Reviews Sentiment Analysis
+  Learn Text Processing Basics with Python
+  ─────────────────────────────────────────────────────────────────────
+  KKR Gen AI Innovations | https://kkrgenaiinnovations.com/
+  WhatsApp: +1 470-861-6312
+======================================================================
+
+  STEP 1 — Loading Reviews
+  ─────────────────────────────────────────────────────────────────────
+  ✅ Loaded 30 reviews from: data/sample_reviews.csv
+
+  STEP 2 — Text Preprocessing
+  ─────────────────────────────────────────────────────────────────────
+  Preprocessing 30 reviews...
+
+  Example (Review #1):
+    Original : This laptop is absolutely amazing! The performance is outstanding...
+    Cleaned  : this laptop is absolutely amazing the performance is outstanding...
+    Tokens   : ['laptop', 'absolutely', 'amazing', 'performance', 'outstanding']...
+    Words    : 14
+
+  STEP 3 — Sentiment Analysis
+  ─────────────────────────────────────────────────────────────────────
+  Using method: 'keyword'
+  Analyzing 30 reviews...
+
+  STEP 4 — Results
+  ─────────────────────────────────────────────────────────────────────
+
+======================================================================
+  INDIVIDUAL REVIEW ANALYSIS RESULTS
+======================================================================
+
+ ID  Sentiment     Score    Review Preview
+----------------------------------------------------------------------
+  1.  ✅ POSITIVE    +4   This laptop is absolutely amazing! The performan...
+  2.  ❌ NEGATIVE    -4   Terrible product. Broke after 2 days. Waste of m...
+  3.  ➖ NEUTRAL      0   The phone is okay. Nothing special. Camera is av...
+  4.  ✅ POSITIVE    +3   Fantastic tablet! Super fast, beautiful display...
+  5.  ❌ NEGATIVE    -4   Worst smartwatch ever. Constantly disconnects, p...
+  6.  ➖ NEUTRAL      0   It's a keyboard. Types fine. Nothing exciting ab...
+  7.  ✅ POSITIVE    +3   Love this mouse! Smooth movement, great grip, an...
+  8.  ❌ NEGATIVE    -5   Completely useless. Stopped charging after a week...
+  9.  ➖ NEUTRAL     +1   Works as expected. All ports function correctly...
+ 10.  ✅ POSITIVE    +5   Absolutely stunning monitor! Crystal clear pictur...
+ 11.  ➖ NEUTRAL     -1   Mediocre sound quality. Expected much better for...
+ 12.  ✅ POSITIVE    +5   Incredible camera! Photos are breathtaking, easy...
+ 13.  ❌ NEGATIVE    -4   Piece of junk. Always jamming, ink cartridges em...
+ 14.  ➖ NEUTRAL     +1   Pretty good router. Internet speed is stable...
+ 15.  ✅ POSITIVE    +3   This webcam is perfect for video calls! Crystal...
+ 16.  ➖ NEUTRAL      0   Average microphone. Sound is decent. Nothing spec...
+ 17.  ✅ POSITIVE    +4   Oh my goodness, this chair is incredible! Super c...
+ 18.  ❌ NEGATIVE    -3   Poor quality lamp. Flickers constantly and the br...
+ 19.  ✅ POSITIVE    +4   Best coffee maker I've owned! Makes perfect coffe...
+ 20.  ➖ NEUTRAL      0   The blender works, I guess. Nothing to get excit...
+ 21.  ✅ POSITIVE    +3   Absolutely love this air fryer! Food comes out cr...
+ 22.  ❌ NEGATIVE    -3   Total disappointment. Suction is weak, clogs cons...
+ 23.  ➖ NEUTRAL      0   Standard iron. Heats up well. No issues. Does th...
+ 24.  ✅ POSITIVE    +3   Amazing backpack! So many pockets, super comfort...
+ 25.  ❌ NEGATIVE    -2   Thin and low quality. Cards fall out. Not what I...
+ 26.  ✅ POSITIVE    +3   These sunglasses are wonderful! Great UV protect...
+ 27.  ➖ NEUTRAL      0   It's just a watch. Tells time. Nothing fancy...
+ 28.  ❌ NEGATIVE    -4   Worst shoes I've ever bought. Hurt my feet, fell...
+ 29.  ✅ POSITIVE    +5   This jacket is superb! Warm, stylish, and fits pe...
+ 30.  ➖ NEUTRAL     +1   T-shirt is fine. Fits normally. Decent quality f...
+----------------------------------------------------------------------
+
+======================================================================
+  ANALYSIS SUMMARY
+======================================================================
+
+  Total Reviews Analyzed : 30
+
+  Sentiment Breakdown:
+  ─────────────────────────────────────────────────────────────────────
+   ✅  POSITIVE  :   13 reviews  ( 43.3%)  ████████████░░░░░░░░░░░░░
+   ❌  NEGATIVE  :    8 reviews  ( 26.7%)  ███████░░░░░░░░░░░░░░░░░░
+   ➖  NEUTRAL   :    9 reviews  ( 30.0%)  ████████░░░░░░░░░░░░░░░░░
+  ─────────────────────────────────────────────────────────────────────
+
+  Overall Business Verdict:
+   👍  Good. Most customers are satisfied.
+======================================================================
+
+======================================================================
+  KEYWORD FREQUENCY ANALYSIS
+======================================================================
+
+  Top 8 Positive Words Found:
+     1. amazing              (5 times)  █████
+     2. best                 (5 times)  █████
+     3. great                (4 times)  ████
+     4. love                 (4 times)  ████
+     5. perfect              (3 times)  ███
+     6. incredible           (3 times)  ███
+     7. comfortable          (2 times)  ██
+     8. wonderful            (2 times)  ██
+
+  Top 8 Negative Words Found:
+     1. waste                (4 times)  ████
+     2. terrible             (3 times)  ███
+     3. broke                (3 times)  ███
+     4. worst                (3 times)  ███
+     5. disappointing        (2 times)  ██
+     6. useless              (2 times)  ██
+     7. poor                 (2 times)  ██
+     8. junk                 (2 times)  ██
+
+======================================================================
+  ANALYSIS COMPLETE!
+  KKR Gen AI Innovations | https://kkrgenaiinnovations.com/
+======================================================================
+
+
+======================================================================
+  CUSTOM REVIEW ANALYSIS EXAMPLE
+  Command: python main.py --custom "Not bad at all! Better than expected."
+======================================================================
+
+  CUSTOM REVIEW ANALYSIS
+======================================================================
+
+  Your Review: "Not bad at all! Better than expected."
+
+  STEP 1 — Text Preprocessing:
+    Original : Not bad at all! Better than expected.
+    Cleaned  : not bad at all better than expected
+    Tokens   : ['better', 'expected']
+    Word Count: 2 words
+
+  STEP 2 — Keyword-Based Sentiment:
+    Sentiment    : ✅ POSITIVE
+    Score        : +1
+    Positive cues: ['not bad']
+    Negative cues: []
+
+  STEP 3 — VADER Sentiment:
+    Sentiment    : ✅ POSITIVE
+    Compound     : +0.4404
+
+======================================================================
+
+
+======================================================================
+  DETAILED ANALYSIS EXAMPLE
+  Command: python main.py --show-detail
+======================================================================
+
+  Review #1 — DETAILED ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Original Text : "This laptop is absolutely amazing! The performance is outstanding..."
+  Final Verdict : ✅ POSITIVE
+
+  Keyword Method:
+    Score        : +4
+    Positive cues: ['amazing', 'outstanding', 'excellent', 'best']
+    Negative cues: []
+
+  VADER Method:
+    Compound : +0.8934
+    Positive : 0.432  |  Negative: 0.000  |  Neutral: 0.568
+
+──────────────────────────────────────────────────────────────────────
+
+  Review #2 — DETAILED ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Original Text : "Terrible product. Broke after 2 days. Waste of money."
+  Final Verdict : ❌ NEGATIVE
+
+  Keyword Method:
+    Score        : -4
+    Positive cues: []
+    Negative cues: ['terrible', 'broke', 'waste', 'disappointed']
+
+  VADER Method:
+    Compound : -0.7650
+    Positive : 0.000  |  Negative: 0.545  |  Neutral: 0.455
+
+──────────────────────────────────────────────────────────────────────
+
+  Review #3 — DETAILED ANALYSIS
+──────────────────────────────────────────────────────────────────────
+  Original Text : "The phone is okay. Nothing special. Camera is average."
+  Final Verdict : ➖ NEUTRAL
+
+  Keyword Method:
+    Score        : 0
+    Positive cues: ['okay']
+    Negative cues: []
+
+  VADER Method:
+    Compound : +0.0258
+    Positive : 0.175  |  Negative: 0.000  |  Neutral: 0.825
+
+──────────────────────────────────────────────────────────────────────
